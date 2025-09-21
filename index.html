@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
     <style>
-        .manrope> {
+        .manrope {
             font-family: "Manrope", sans-serif;
         }
     </style>
@@ -29,10 +29,10 @@
         }
     </script>
 </head>
-<body>
+<body class="manrope">
     <main class="max-w-screen-2xl mx-auto px-16 lg:px-20">
         <!-- hero-section -->
-        <section class="flex justify-around">
+        <section class="lg:flex justify-around">
             <!-- text- Container -->
             <div class="max-w-xl">
                 <h1 class=" leading-tight text-7xl text-[#1C1C1C] font-bold">It's good 
@@ -54,7 +54,7 @@
                     <img class="w-full" src="images/banner.png" alt="">
                 </div>
                 <!-- card-section -->
-                <div class="absolute bg-white flex items-center gap-2 shadow-xl px-5 py-4 rounded-lg  left-36 bottom-1">
+                <div class="absolute bg-white flex items-center gap-2 shadow-xl px-5 py-4 rounded-lg  left-36 bottom-1 hover:scale-105 duration-300">
                     <!-- icon -->
                     <div>
                         <i class="fa-solid fa-star text-yellow-300 font-bold text-4xl"></i>
@@ -66,6 +66,62 @@
                         </p>
                     </div>
                 </div>
+            </div>
+        </section>
+        <section class="my-32 space-y-6 text-center">
+            <h2 class="font-extrabold text-[#1C1C1C] text-5xl">Our Featured Products</h2>
+            <p class="font-medium text-[#777777]">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, <br> by injected humour, or randomized words which don't look even slightly believable. </p>
+            <!-- card-section -->
+            <div class=" grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- card-1 -->
+                <div class="rounded-xl text-center bg-gradient-to-l from-[#F4F4F4] to-[#F4F4F4] px-16 py-8 flex flex-col items-center justify-center space-y-4 hover:scale-105 duration-300">
+                    <img  src="images/tea-1.png" alt="">
+                    <h3 class="font-extrabold text-2xl text-[#1C1C1C]">Milk Tea</h3>
+                    <p class="font-semibold text-[#777777]">Creamer could be replaced by fresh milk</p>
+                </div>
+                <!-- card-2 -->
+                <div class="rounded-xl text-center bg-gradient-to-l from-[#F4F4F4] to-[#F4F4F4] px-16 py-8 flex flex-col items-center justify-center space-y-4 hover:scale-105 duration-300">
+                    <img  src="images/tea-2.png" alt="">
+                    <h3 class="font-extrabold text-2xl text-[#1C1C1C]">Green Tea</h3>
+                    <p class="font-semibold text-[#777777]">Rich in antioxidants and nutrients</p>
+                </div>
+                <!-- card-3 -->
+                <div class="rounded-xl text-center bg-gradient-to-l from-[#F4F4F4] to-[#F4F4F4] px-16 py-8 flex flex-col items-center justify-center space-y-4 hover:scale-105 duration-300">
+                    <img  src="images/tea-3.png" alt="">
+                    <h3 class="font-extrabold text-2xl text-[#1C1C1C]">Black Tea</h3>
+                    <p class="font-semibold text-[#777777]">Strong flavor and higher caffeine</p>
+                </div>
+                <!-- card-4 -->
+                <div class="rounded-xl text-center bg-gradient-to-l from-[#F4F4F4] to-[#F4F4F4] px-16 py-8 flex flex-col items-center justify-center space-y-4 hover:scale-105 duration-300">
+                    <img  src="images/tea-4.png" alt="">
+                    <h3 class="font-extrabold text-2xl text-[#1C1C1C]">Herbal Tea</h3>
+                    <p class="font-semibold text-[#777777]">Naturally caffeine-free and soothing</p>
+            </div>
+        </section>
+        <!-- freshly-section -->
+        <section class="grid grid-cols-1 gap-5 lg:grid-rows-1 lg:grid-cols-2 mb-32">
+            <!-- img-section -->
+            <div class="w-5/6 grid grid-cols-2  grid-rows-3 gap-6">
+                <!-- fresh-img-1 -->
+                <div class="bg-gradient-to-r from-red-100 to-yellow-50 rounded-xl hover:scale-105 duration-300"></div>
+                <!-- fresh-img-2 -->
+                <div class="bg-[#E6A623] bg-opacity-10 row-span-2 rounded-xl py-12 hover:scale-105 duration-300"><img class="mx-auto" src="images/fresh-1.png" alt=""></div>
+                <!-- fresh-img-3 -->
+                <div class="bg-[#577639] bg-opacity-10 row-span-2 rounded-xl py-12 hover:scale-105 duration-300"><img class="mx-auto" src="images/fresh-2.png" alt=""></div>
+                <!-- fresh-img-4 -->
+                <div class="bg-gradient-to-r from-[#D9D9D9] to-[#FFFFFF] rounded-xl hover:scale-105 duration-300"></div>
+            </div>
+            <!-- text-section -->
+            <div>
+                <h1 class="text-5xl font-extrabold">Great Tea, Freshly<br> Presented</h1>
+                <br>
+                <p class="text-gray-600">The meaning of gong cha is chaise is to provide the best tea to emperor from all possessions . It represents the highest quality and self expectation. Establishing in 2006, Gong cha had been deeply appreciated by its customs  because of good words of mouth and unique customized service originated from Taiwan.</p>
+                <br>
+                <h1 class="text-xl font-extrabold mb-4">Unique Taste</h1>
+                <p>A Unique and different style from other teapots gives a <br> luxurious and minimalist impression</p>
+                <br>
+                <h1 class="text-xl font-extrabold mb-4">Premium Quality</h1>
+                <p>Premium Quality that makes tea more elegant and more <br> durable when you use it.</p>
             </div>
         </section>
     </main>
